@@ -1,0 +1,160 @@
+body {
+    background-color: #101422;
+    font-family: "roboto";
+    color: #9ca3af;
+    margin: 2px;
+}
+
+h1{
+    font-family: "Bebas Neue";
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #00e5ff;
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0 0 8px;
+    color: #00e5ff;
+    text-align: center;
+}
+
+p {
+    font-family: "roboto";
+    line-height: 1.6;
+    color: #9ca3af;
+    font-size: 15px;
+}
+
+strong {
+    font-family: "roboto";
+    color: #ffae00;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #2c363f;
+    margin: 24px 0;
+}
+
+.home {
+    margin-top: 200px;
+    justify-content: center; 
+    text-align: center;     
+}
+
+.story,
+.portrait {
+    box-sizing: border-box;
+    width: 50%;
+    float: left;
+    padding: 20px;
+}
+
+.story {
+  width: 50%;
+  height: 400px;
+  margin-bottom: 0;
+  border: 1px transparent;  
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  text-align: center;    
+}
+
+
+.portrait {
+    width: 50%;
+    height: 400px;
+    display: flex;
+    border: 1px transparent;
+    margin-bottom: 0;
+    text-align: center;
+    border: 1px;
+    align-items: center;
+}
+
+.location,
+.inquiries {
+  box-sizing: border-box;
+  width: 50%;
+  float: left;
+  padding: 20px;
+}
+
+.location {
+    width: 50%;
+    height: 400px;
+    flex: 1;
+    margin-bottom: 0;
+    border: 1px;
+}
+
+.inquiries {
+    padding-left: 130px;
+    width: 50%;
+    height: 400px;
+    flex: 1;
+    margin-bottom: 0;
+    border: 1px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+}
+
+button {
+    margin-top: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #00e5ff;
+    background: transparent;
+    color: #00e5ff;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00e5ff9a;
+    transform: translateY(-2px);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #1f2933;
+    background-color: #0b0f1a;
+    color: #f5f5f5;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#message, textarea{
+    height: 120px;
+}
+
+.products {
+    justify-content: center; 
+    text-align: center; 
+}
+
+figure {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #9ca3af;
+}
+
+td img {
+    box-shadow: 0 10px 18px #000000;
+    border: 2px solid #9ca3af;
+}
+
+td {
+    margin: 2%;
+}
